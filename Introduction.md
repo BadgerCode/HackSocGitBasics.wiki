@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ Introduction
+opy is always kept up to date > [Wiki](Home) ▸ Introduction
 
 # Git Introduction #
 
@@ -7,10 +7,17 @@
 
 In Git, _a collection of files_ is called a **Repository**.
 Typically, you will use **one repository per project**<br>
-[[https://github.com/BadgerCode/HackSocGitBasics/wiki/images/repository.png|alt=repository]]
+[[http://i.imgur.com/9fPtPYE.png|alt=repository]]
 
 If you're working on multiple independent systems which communicate with eachother, it's best to have one repository per system.<br>
 This allows you to work on each system without the risk of changing 
+
+### What is a Git workflow? ###
+A **workflow** defines the way you use Git during your development process.<br>
+Some examples include:
+* **Centralised workflow**- You pick one copy of the repository to be the main version. This copy is always kept up to date 
+* **Feature branch workflow**
+* **Gitflow workflow**
 
 ### Why you should use Git in your projects ###
 Simply put, Git 
@@ -31,4 +38,3 @@ Git can be used to make collaboration on a project easier. Using Git:
     * This allows them to review the changes and discuss parts they may not agree on. 
     * It also helps you to catch mistakes in your work as you can get another set of eyes to look over the exact changes you made.
 
-Using a service like **GitHub** with the **centralised workflow**
