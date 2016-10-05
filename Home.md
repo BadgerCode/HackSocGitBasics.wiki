@@ -5,6 +5,9 @@ This wiki is the follow up of the Git basics talk at the HackSoc introduction ev
 
 There will be resources on here to help you learn the basics of Git.
 
+### Introduction ###
+If you're new to Git, you should first read the [Introduction](/BadgerCode/HackSocGitBasics/Wiki/Basics-1-GettingStarted.md).
+
 ### Git Basics ###
 1. [Getting Started](/BadgerCode/HackSocGitBasics/Wiki/Basics-1-GettingStarted.md)
 2. [Making Changes](/BadgerCode/HackSocGitBasics/Wiki/Basics-2-MakingChanges.md)
