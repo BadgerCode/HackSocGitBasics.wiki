@@ -1,4 +1,4 @@
-opy is always kept up to date > [Wiki](Home) ▸ Introduction
+> [Wiki](Home) ▸ Introduction
 
 # Git Introduction #
 
