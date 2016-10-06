@@ -35,4 +35,4 @@ Git can be used to make collaboration on a project easier. Using Git:
     * It also helps you to catch mistakes in your work as you can get another set of eyes to look over the exact changes you made.
 
 <br>
-> Next - [Setting Up Git](/BadgerCode/HackSocGitBasics/Wiki/Introduction-2-Setting-Up-Git.md)
+> Next - [Setting Up Git](/BadgerCode/HackSocGitBasics/wiki/Introduction-2-Setting-Up-Git)

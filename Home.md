@@ -8,9 +8,9 @@ There will be resources on here to help you learn the basics of Git.
 ### Introduction ###
 If you're new to Git or Git Bash, you should start here.
 
-1. [Introduction](/BadgerCode/HackSocGitBasics/Wiki/Introduction-1-Introduction.md).
-2. [Setting Up Git](/BadgerCode/HackSocGitBasics/Wiki/Introduction-2-Setting-Up-Git.md).
-3. [Git Bash Explained](/BadgerCode/HackSocGitBasics/Wiki/Introduction-3-Git-Bash-Explained.md).
+1. [Introduction](/BadgerCode/HackSocGitBasics/wiki/Introduction-1-Introduction).
+2. [Setting Up Git](/BadgerCode/HackSocGitBasics/wiki/Introduction-2-Setting-Up-Git).
+3. [Git Bash Explained](/BadgerCode/HackSocGitBasics/wiki/Introduction-3-Git-Bash-Explained).
 
 ### Links ###
 * [Git Download](https://git-scm.com/downloads)

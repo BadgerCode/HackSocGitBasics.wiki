@@ -38,4 +38,4 @@ _The last line disables a pop-up box whenever you need to enter your GitHub cred
 _If you want to use Git Bash as little as possible, you can use your operating system's native file manager (e.g. "explorer" in windows) and just use Git Bash for Git-related things._
 
 <br>
-> Next - [Git Bash Explained](/BadgerCode/HackSocGitBasics/Wiki/Introduction-3-Git-Bash-Explained.md)
+> Next - [Git Bash Explained](/BadgerCode/HackSocGitBasics/wiki/Introduction-3-Git-Bash-Explained)
