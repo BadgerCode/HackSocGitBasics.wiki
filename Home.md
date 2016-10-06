@@ -6,7 +6,12 @@ This wiki is the follow up of the Git basics talk at the HackSoc introduction ev
 There will be resources on here to help you learn the basics of Git.
 
 ### Introduction ###
-If you're new to Git, you should first read the [Introduction](/BadgerCode/HackSocGitBasics/Wiki/Basics-1-GettingStarted.md).
+If you're new to Git or Git Bash, you should start here.
+
+1. [Introduction](/BadgerCode/HackSocGitBasics/Wiki/Basics-1-GettingStarted.md).
+2. [Setting Up Git](/BadgerCode/HackSocGitBasics/Wiki/SettingUpGit.md).
+3. [How To Use Bash](/BadgerCode/HackSocGitBasics/Wiki/HowToUseBash.md).
+
 
 ### Git Basics ###
 1. [Getting Started](/BadgerCode/HackSocGitBasics/Wiki/Basics-1-GettingStarted.md)
@@ -20,3 +25,4 @@ If you're new to Git, you should first read the [Introduction](/BadgerCode/HackS
     * Note: In this explanation of centralised workflow, they only use the master branch
     * Note: In this explanation of feature branches, they use rebasing instead of merging
 * [Merging vs Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/summary)
+* [Git basics video tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAKWClAD_iKpNC0bGHxGhcx)
