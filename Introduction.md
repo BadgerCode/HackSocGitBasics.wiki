@@ -12,16 +12,10 @@ Typically, you will use **one repository per project**<br>
 If you're working on multiple independent systems which communicate with eachother, it's best to have one repository per system.<br>
 This allows you to work on each system without the risk of changing 
 
-### What is a Git workflow? ###
-A **workflow** defines the way you use Git during your development process.<br>
-Some examples include:
-* **Centralised workflow**- You pick one copy of the repository to be the main version. This copy is always kept up to date 
-* **Feature branch workflow**
-* **Gitflow workflow**
+## Why you should use Git in your projects ##
+Simply put, Git will keep a detailed history of changes made to your project and can make working on a project with other people a lot easier.
 
-### Why you should use Git in your projects ###
-Simply put, Git 
-
+### History ###
 Git keeps track of changes in your repository. This can be used to:
 * Find out when a change was made and who by
 * Revert a change
@@ -29,6 +23,8 @@ Git keeps track of changes in your repository. This can be used to:
 * Find all changes that have happened to a file
 * Browse the repository at a specific point in time
 * Find the last time any files in a directory were changed
+
+### Collaboration ###
 
 Git can be used to make collaboration on a project easier. Using Git:
 * Multiple people can work on the repository at the same time

@@ -1,6 +1,22 @@
-> [Wiki](Home) ▸ How to use Bash
+> [Wiki](Home) ▸ How to use Git Bash
 
 # How to use Bash #
+
+Git Bash is the command line interface for Git.<br>
+The interface uses **linux commands**.
+
+[[http://i.imgur.com/pUsKh8W.png|alt=Git Bash Window]]
+
+When entering commands, type in the command and press **enter** to submit it.<br>
+Some commands will print(write back) out response messages.
+
+### Shell Prompt ###
+Every time you enter (submit) a command, Git will output the **shell prompt**
+
+[[http://i.imgur.com/fGZG77w.png|alt=Git Bash Shell Prompt]]
+
+1. This is **your username**@**your computer name**. 
+   1. Your username
 
 ### Paths (Locations) ###
 Any command which takes a _path_ can take the **full location** to a file/directory, or a **relative location** i.e. the path to that file/directory from your current location.<br>

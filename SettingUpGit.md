@@ -22,7 +22,9 @@ Git Bash puts a **$** at the start of each line to indicate it has finished the 
 ### The basics ###
 We will first need to tell Git who we are so any changes we make are attributed to us.
 
-To configure Git, you will need to enter the following commands one-at-a-time.<br>
+To configure Git, you will need to enter the following commands.<br>
+Type in one line at a time and press **enter** after each.
+
 Make sure to add YOUR_GITHUB_EMAIL_HERE and YOUR_NAME_HERE.
 * git config --global user.email "YOUR_GITHUB_EMAIL_HERE"
 * git config --global user.name "YOUR_NAME_HERE"
